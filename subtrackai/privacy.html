@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy — SubTrackAI</title>
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 24px 20px 60px;
+    line-height: 1.55;
+    color: #1a1a1a;
+    background: #ffffff;
+  }
+  @media (prefers-color-scheme: dark) {
+    body { color: #e6e6e6; background: #121212; }
+    a { color: #8ab4ff; }
+    table, th, td { border-color: #3a3a3a !important; }
+  }
+  h1 { font-size: 1.6rem; margin-bottom: 4px; }
+  h2 { font-size: 1.15rem; margin-top: 2em; border-bottom: 1px solid #ddd; padding-bottom: 6px; }
+  .meta { color: #777; font-size: 0.9rem; margin-bottom: 1.5em; }
+  ul { padding-left: 1.2em; }
+  li { margin-bottom: 0.4em; }
+  table { width: 100%; border-collapse: collapse; margin: 1em 0; font-size: 0.92rem; }
+  th, td { text-align: left; padding: 8px 10px; border: 1px solid #ddd; vertical-align: top; }
+  th { background: rgba(127,127,127,0.08); }
+  a { color: #3355dd; word-break: break-word; }
+  .note { background: rgba(127,127,127,0.08); padding: 12px 14px; border-radius: 8px; font-size: 0.92rem; }
+</style>
+</head>
+<body>
+
+<h1>Privacy Policy</h1>
+<p class="meta">SubTrackAI · Last updated: November 30, 2026</p>
+
+<h2>Summary</h2>
+<p>SubTrackAI is a subscription-tracking app. It stores the subscription details you enter so it can show totals and send renewal reminders, and it uses Firebase (Google) and RevenueCat to run accounts, sync your data, and handle Premium purchases. We do not show ads, do not use any advertising SDK, and do not sell your data.</p>
+
+<h2>Who we are</h2>
+<p>SubTrackAI is published by <strong>Nowrin App Store</strong>, based in Jamalpur, Bangladesh. Contact: <a href="mailto:nowrinappstore12@gmail.com">nowrinappstore12@gmail.com</a>.</p>
+
+<h2>Data the app collects</h2>
+
+<h3>Account &amp; profile (Firebase Authentication)</h3>
+<ul>
+  <li>Email address and, for email/password sign-in, a password — your password is stored and verified by Firebase Authentication; we never see or store it ourselves.</li>
+  <li>If you sign in with Google: your Google display name and profile photo URL.</li>
+  <li>If you sign in with Apple: your name and email, only if you choose to share them.</li>
+  <li>A unique account ID assigned by Firebase Authentication.</li>
+</ul>
+
+<h3>Subscription-tracking data you enter (Cloud Firestore)</h3>
+<ul>
+  <li>Each subscription you add: name, price, currency, billing cycle, category, renewal/trial dates, status, any notes, a cancellation link, and a logo/color if you set one.</li>
+  <li>Your home currency, language/locale, and reminder-timing preferences.</li>
+  <li>If you use Family Sharing: the list of member accounts in your family and pending invite email addresses.</li>
+</ul>
+
+<h3>Push-notification token (Firebase Cloud Messaging)</h3>
+<p>A device token is stored under your account so our server can send you a notification a few days before a subscription renews. It is not used for anything else.</p>
+
+<h3>Purchases &amp; subscription status (RevenueCat)</h3>
+<p>When you buy or restore Premium, purchase and transaction information from Google Play or the App Store is shared with <strong>RevenueCat, Inc.</strong>, a subscription-management service we use, linked to your SubTrackAI account ID (not your email). RevenueCat reports back whether your Premium entitlement is active. See <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">RevenueCat's privacy policy</a>.</p>
+
+<h3>Crash &amp; diagnostic data (Firebase Crashlytics)</h3>
+<p>If the app crashes or hits an error, Firebase Crashlytics (Google) automatically receives a crash report containing the device model, OS version, app version, and the error details. This does not include your subscriptions or account email.</p>
+
+<h3>App usage data (Firebase Analytics)</h3>
+<p>The app includes Firebase Analytics, which lets Google automatically collect basic usage signals (such as app opens and screens viewed) and device/OS information, tied to an anonymous identifier rather than your name or email.</p>
+
+<h3>App integrity check (Firebase App Check)</h3>
+<p>On Android and iOS, the app uses Play Integrity / App Attest to confirm that requests to our servers come from a genuine, untampered copy of the app. This produces a short-lived technical token and is not used to identify or track you personally.</p>
+
+<h3>Currency exchange rates</h3>
+<p>Once a day, our server fetches public currency exchange rates from a third-party FX data provider to convert subscription totals into your home currency. This is a generic, server-side lookup — no personal or account data is ever sent to that provider.</p>
+
+<h2>Who we share data with</h2>
+<table>
+<tr><th>Service</th><th>Purpose</th><th>What it receives</th></tr>
+<tr><td>Google Firebase (Auth, Firestore, Cloud Messaging, Functions, Crashlytics, Analytics, App Check)</td><td>Running accounts, storing your data, sending reminders, crash/usage diagnostics</td><td>Account/profile data, subscription data, device token, crash &amp; usage data</td></tr>
+<tr><td>RevenueCat, Inc.</td><td>Managing Premium purchases/entitlements</td><td>Purchase/transaction data, your account ID</td></tr>
+<tr><td>Google Play / Apple App Store</td><td>Processing the actual payment</td><td>Payment details — handled entirely by Google/Apple, never seen by us</td></tr>
+</table>
+
+<h2>What we don't do</h2>
+<ul>
+  <li>We do not show ads or include any advertising SDK.</li>
+  <li>We do not sell or rent your personal data to anyone.</li>
+  <li>We do not request access to your contacts, camera, microphone, or location — the app never asks for those permissions.</li>
+  <li>We do not share your subscription data with anyone beyond the service providers listed above, used strictly to operate the app.</li>
+</ul>
+
+<h2>Where your data is stored</h2>
+<p>Your data is stored on Google Firebase / Google Cloud infrastructure.</p>
+
+<h2>Data retention &amp; deletion</h2>
+<p>We keep your data for as long as your account exists. You can delete your account at any time — see our <a href="delete-account.html">Account Deletion</a> page for exact steps. Deleting your account automatically and promptly removes your profile, your subscriptions, and your device tokens, and removes you from any shared family.</p>
+
+<h2>Your choices</h2>
+<ul>
+  <li>Edit or delete any subscription you've added, at any time, inside the app.</li>
+  <li>Delete your entire account and data — see <a href="delete-account.html">Account Deletion</a>.</li>
+  <li>Request a copy of your data, or ask a question about this policy, by emailing <a href="mailto:nowrinappstore12@gmail.com">nowrinappstore12@gmail.com</a>.</li>
+</ul>
+
+<h2>Children's privacy</h2>
+<p>SubTrackAI is not directed at children under 13, and we do not knowingly collect personal data from children.</p>
+
+<h2>Changes to this policy</h2>
+<p>We may update this policy from time to time. Changes take effect when posted here, with an updated "Last updated" date above.</p>
+
+<h2>Contact</h2>
+<p class="note">Nowrin App Store · Jamalpur, Bangladesh · <a href="mailto:nowrinappstore12@gmail.com">nowrinappstore12@gmail.com</a></p>
+
+</body>
+</html>
