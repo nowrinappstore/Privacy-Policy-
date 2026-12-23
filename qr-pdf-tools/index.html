@@ -84,7 +84,7 @@
 <body>
 <main>
   <h1>Privacy Policy</h1>
-  <div class="meta">ScanResizePDF&amp;QRCode · Effective date: November 4, 2026</div>
+  <div class="meta">ScanResizePDF&amp;QRCode · Effective date: December 23, 2026</div>
 
   <div class="card">
     <strong>Summary:</strong> ScanResizePDF&amp;QRCode processes your photos, PDFs, and scanned
@@ -103,8 +103,9 @@
   <h2>Data the app processes on your device</h2>
   <p>These items are used to provide the app's core features and never leave your device unless you explicitly share or export a result (e.g. tapping Share):</p>
   <ul>
-    <li><strong>Camera:</strong> used to scan QR codes and barcodes. Camera frames are analyzed in real time and are not recorded or stored.</li>
+    <li><strong>Camera:</strong> used to scan QR codes/barcodes and to capture pages with the Document Scanner. QR/barcode frames are analyzed in real time and are not recorded or stored. Pages you capture with the Document Scanner are saved as image files on your device: first in a temporary session folder while you're actively scanning, then — only if you choose to save the scan — in the app's Document Library folder. Temporary scan files are deleted automatically once you finish or cancel that scan session, and any left-over temporary files from an interrupted session are cleared the next time you open the Document Scanner. Documents saved to the Document Library stay on your device until you delete them yourself: open Document Library, choose a document's menu, tap "Delete", and confirm — this permanently removes that document and all its pages from your device.</li>
     <li><strong>Photos and files:</strong> used when you pick an image or PDF to resize, compress, merge, split, or convert. Files are read, processed, and written back to your device or to wherever you choose to share/export them.</li>
+    <li><strong>PDF passwords and signatures:</strong> when you add or remove a PDF password, or stamp a signature image onto a PDF, the password and the signature image are used only in memory to perform that one operation and are written into the resulting PDF file on your device. We do not store your passwords or signature images separately, and they are never transmitted anywhere — the whole operation happens on-device.</li>
   </ul>
   <p>We do not have a server, so none of the above content is transmitted to us.</p>
 
@@ -113,9 +114,21 @@
   <table>
     <tr><th>Service</th><th>Purpose</th><th>Data involved</th></tr>
     <tr>
-      <td>Google AdMob</td>
-      <td>Shows banner and interstitial ads to free users</td>
-      <td>Advertising ID, device/app info, approximate location, ad interaction data. In the EEA, UK, and Switzerland, a consent form (Google's User Messaging Platform) is shown before any personalized ads are requested; you can change your choice any time from Settings &gt; Privacy Options.</td>
+      <td>Google AdMob — Banner ads</td>
+      <td>Shows a banner ad within tool screens to free users</td>
+      <td rowspan="4">Advertising ID, device/app info, approximate location, ad interaction data. In the EEA, UK, and Switzerland, a consent form (Google's User Messaging Platform) is shown before any personalized ads are requested; you can change your choice any time from Settings &gt; Privacy Options.</td>
+    </tr>
+    <tr>
+      <td>Google AdMob — Interstitial ads</td>
+      <td>Shows a full-screen ad at natural breaks (e.g. after exporting a file) to free users</td>
+    </tr>
+    <tr>
+      <td>Google AdMob — Rewarded ads</td>
+      <td>Lets free users watch an optional ad to unlock a premium action (e.g. extra image slots)</td>
+    </tr>
+    <tr>
+      <td>Google AdMob — App open ads</td>
+      <td>Shows an ad when you bring the app to the foreground, to free users</td>
     </tr>
     <tr>
       <td>Firebase Analytics</td>
@@ -141,13 +154,15 @@
   <h2>What we don't collect</h2>
   <ul>
     <li>We don't require account creation, so we don't collect your name, email, or phone number.</li>
-    <li>We never upload the photos, PDFs, or scanned QR/barcode content you process in the app.</li>
+    <li>We never upload the photos, PDFs, scanned document pages, or scanned QR/barcode content you process in the app.</li>
+    <li>We never see or store the passwords you set on a PDF, or the signature images you stamp onto one.</li>
   </ul>
 
   <h2>Your choices</h2>
   <ul>
     <li><strong>Ad personalization:</strong> manage your consent choice any time from Settings &gt; Privacy Options (shown where required by law).</li>
     <li><strong>Permissions:</strong> you can revoke camera or photo access at any time from your device's app settings; the related features simply won't work until re-granted.</li>
+    <li><strong>Scanned documents:</strong> delete any document you've saved to the Document Library at any time from within the app (Document Library &gt; document menu &gt; Delete). Uninstalling the app also removes all scanned pages and saved documents, since they're stored only on your device.</li>
     <li><strong>Remove ads:</strong> the optional Premium subscription disables ads entirely.</li>
   </ul>
 
